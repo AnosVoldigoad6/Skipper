@@ -1,0 +1,29 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "name": "jojo",
+      "email": "lol",
+      "city": "Berlin",
+      "status": false,
+      "avatar": ""
+    },
+
+    {
+      "id": "2",
+      "avatar": "",
+      "name": "Anos Voldigoad",
+      "city": "Delzogeid",
+      "email": "anosvoldigoad@gmail.com",
+      "status": false
+    },
+    {
+      "id": "3",
+      "name": "Nakoski",
+      "email": "akdpof",
+      "city": "Berlin",
+      "status": true,
+      "avatar": ""
+    }
+  ]
+}

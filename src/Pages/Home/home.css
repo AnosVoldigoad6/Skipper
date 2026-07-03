@@ -1,0 +1,21 @@
+/* Плавная прокрутка по якорям навигации */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Лёгкое «парение» аватаров в лупе героя */
+@keyframes hero-bob {
+  0%, 100% { transform: translateY(0); }
+  50%      { transform: translateY(-7px); }
+}
+
+.hero-bob {
+  animation: hero-bob 5s ease-in-out infinite;
+}
+
+/* Уважаем настройку «уменьшить движение» */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hero-bob { animation: none; }
+  * { transition-duration: 0.01ms !important; }
+}

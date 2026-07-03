@@ -1,0 +1,183 @@
+{
+    "navbar":{
+        "home":"Home",
+        "about":"About",
+        "contact":"Contact",
+        "registration": "Sing Up"
+
+    },
+
+
+    "home":{
+      "p1":"Woman’s Fashion",
+      "p2":"Men’s Fashion",
+      "p3":"Electronics",
+      "p4":"Home & Lifestyle",
+      "p5":"Medicine",
+      "p6":"Sports & Outdoor",
+      "p7":"Baby’s & Toys",
+      "p8":"Groceries & Pets",
+      "p9":"Health & Beauty",
+
+
+      "today":"Today’s",
+      "flash":"Flash Sales",
+      "days":"Days",
+      "hours":"Hours",
+      "min":"Minutes",
+      "sec":"Seconds",
+      "btnAllProducts":"View All Products",
+
+      "categ":"Categories",
+      "bycateg":"Browse By Category",
+      
+
+      "month":"This Month",
+      "bsp":"Best Selling Products",
+      "bntAll":"View All",
+
+
+      "eyme":"Enhance Your Music Experience",
+      "btnByNow":"Buy Now!",
+
+
+      "ourProducts":"Our Products",
+      "eop":"Explore Our Products",
+      "featured":"Featured",
+      "NewArrival":"New Arrival",
+
+
+      "ri":"Related Item",
+      "size":"Size",
+      "color":"Colours:",
+      "fd":"Free Delivery",
+      "fd1":"Enter your postal code for Delivery Availability",
+      "rd":"Return Delivery",
+      "rd1":"Free 30 Days Delivery Returns. Details"
+
+      
+    },
+
+  "about":{
+    "ourStory":"Our Story",
+    "desc1": "Launced in 2015, Exclusive is South Asia’s premier online shopping makterplace with an active presense in Bangladesh. Supported by wide range of tailored marketing, data and service solutions, Exclusive has 10,500 sallers and 300 brands and serves 3 millioons customers across the region.",
+    "desc2":"Exclusive has more than 1 Million products to offer, growing at a very fast. Exclusive offers a diverse assotment in categories ranging  from consumer.",    
+    "domImg": "Sallers active our site",
+    "criptaImg": "Mopnthly Produduct Sale",
+    "purchasesImg":"Customer active in our site",
+    "moneyImg": "Anual gross sale in our site",
+
+    "tom":"Tom Cruise",
+    "fandc":"Founder & Chairman",
+    "emma":"Emma Watson",
+    "md":"Managing Director",
+    "smith":"Will Smith",
+    "pd":"Product Designer",
+
+
+    "free1":"FREE AND FAST DELIVERY",
+    "free2":"Free delivery for all orders over $140",
+    "twoSeven1":"24/7 CUSTOMER SERVICE",
+    "twoSeven2":"Friendly 24/7 customer support",
+    "money1":"MONEY BACK GUARANTEE",
+    "money2":"We reurn money within 30 days"
+
+  },
+
+
+  "footer":{
+    "exclusive":"Exclusive",
+    "subscribe":"Subscribe",
+    "get":"Get 10% off your first order",
+
+    "support":"Support",
+ 
+    "account":"Account",
+    "mayAccount":"My Account",
+    "cart":"Cart",
+    "wishlist":"Wishlist",
+    "shop":"Shop",
+
+    "qk":"Quick Link",
+    "pp":"Privacy Policy",
+    "tou":"Terms Of Use",
+    "faq":"FAQ",
+    "contact":"Contact",
+    "social":"Social",
+
+    "copy":"@ Copyright Rimel 2022. All right reserved"
+  },
+
+  "notFound":{
+    "notFound":"404 Not Found",
+    "p":"Your visited page not found. You may go home page.",
+    "btn": "Back to home page"
+  },
+
+  "singUp":{
+    "caan":"Create an account",
+    "p1":"Enter your details below",
+    "name":"Name",
+    "emailOrPhone":"Email or phone number",
+    "password":"Password",
+    "ca":"Create Account",
+    "singUp":"Sign up with Google",
+    "aha":"Already have account?",
+    "login":"Log in"
+  },
+
+  "contact":{
+    "ctu":"Call To Us",
+    "p1":"We are available 24/7, 7 days a week.",
+    "p2":"Phone: +8801611112222",
+
+    "wtu":"Write To US",
+    "p3":"Fill out our form and we will contact you within 24 hours.",
+    "p4":"Emails: customer@exclusive.com",
+    "p5":"Emails: support@exclusive.com",
+
+    "name":"Name",
+    "email":"Email",
+    "phone":"Phone",
+    "yourMas":"Your Massage",
+    "btn":"Send Massage"
+  },
+
+  "profile":{
+    "languages":"Languages",
+    "settings":"Settings",
+    "logout":"Logout"
+
+  },
+
+  "logIn":{
+    "logIn":"Log in to Exclusive",
+    "p1":"Enter your details below",
+    "p2":"Forget Password?",
+    "login":"Log In"
+  },
+
+  "cart":{
+    "cart":"Cart",
+    "product":"Product",
+    "price":"Price",
+    "qty":"Quantity",
+    "rth":"Return To Shop",
+    "update":"Update Cart",
+    "remove":"Remove all",
+    "cc":"Coupon Code",
+    "apply":"Apply",
+    "cartTotal":"Cart Total",
+    "subtotal":"Subtotal",
+    "shipping":"Shipping",
+    "free":"Free",
+    "total":"Total",
+    "checkout":"Procees to checkout"
+  }
+
+
+
+
+
+  
+}

@@ -8,8 +8,8 @@ const cols = [
 
 const Footer = () => (
   <footer className="bg-[#0D233B] text-white/70">
-    <div className="w-[90%] max-w-[1400px] m-auto">
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-[32px] pt-[56px] pb-[40px]">
+    <div className="w-[90%] max-w-[1400px] m-auto ">
+      <div className="flex items-center justify-between sm:grid-cols-2 lg:grid-cols-4 gap-[32px] pt-[56px] pb-[40px]">
         <div>
           <div className="flex items-center gap-[11px]">
             <LensMark ringColor="#ffffff" className="w-[30px] h-[30px]" />

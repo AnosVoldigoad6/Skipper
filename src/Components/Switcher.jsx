@@ -1,56 +1,26 @@
-import React, { useState } from 'react';
-import { DarkModeSwitch } from 'react-toggle-dark-mode';
-import useDarkSide from '../Hook/useDarkSide';
+import Switch from "@mui/material/Switch";
+import LightModeIcon from "@mui/icons-material/LightMode";
+import DarkModeIcon from "@mui/icons-material/DarkMode";
+import Stack from "@mui/material/Stack";
+import { useThemeMode } from "../contexts/ThemeContext";
 
+// Переключатель темы на MUI Switch. Состояние живёт в ThemeContext
+// (там же оно сохраняется в localStorage и синхронизируется с Tailwind).
 export default function Switcher() {
-    const [colorTheme, setTheme] = useDarkSide();
-    const [darkSide, setDarkSide] = useState(colorTheme === 'light' ? true : false);
+  const { mode, toggleMode } = useThemeMode();
+  const isDark = mode === "dark";
 
-    const toggleDarkMode = checked => {
-        setTheme(colorTheme);
-        setDarkSide(checked);
-    };
-
-
-    const defaultProperties = {
-        dark: {
-            circle: {
-                r: 9,
-            },
-            mask: {
-                cx: '50%',
-                cy: '23%',
-            },
-            svg: {
-                transform: 'rotate(40deg)',
-            },
-            lines: {
-                opacity: 0,
-            },
-        },
-        light: {
-            circle: {
-                r: 5,
-            },
-            mask: {
-                cx: '100%',
-                cy: '0%',
-            },
-            svg: {
-                transform: 'rotate(90deg)',
-            },
-            lines: {
-                opacity: 1,
-            },
-        },
-        springConfig: { mass: 4, tension: 250, friction: 35 },
-    };
-
-    return (
-        <>
-            <div>
-                <DarkModeSwitch sunColor="yellow" moonColor="white" animationProperties={defaultProperties} checked={darkSide} onChange={toggleDarkMode} size={30} />
-            </div>
-        </>
-    );
+  return (
+    <Stack direction="row" alignItems="center" spacing={0.5}>
+      <LightModeIcon sx={{ fontSize: 18, color: isDark ? "text.disabled" : "#F59E0B" }} />
+      <Switch
+        checked={isDark}
+        onChange={toggleMode}
+        size="small"
+        color="primary"
+        inputProps={{ "aria-label": "Переключить тему" }}
+      />
+      <DarkModeIcon sx={{ fontSize: 18, color: isDark ? "#93C5FD" : "text.disabled" }} />
+    </Stack>
+  );
 }

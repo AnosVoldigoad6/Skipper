@@ -1,9 +1,9 @@
 import { useState } from "react";
-import Hero from "../../components/Hero";
-import Categories from "../../components/Categories";
-import Catalog from "../../components/Catalog";
-import HowItWorks from "../../components/HowItWorks";
-import BecomeExpert from "../../components/BecomeExpert";
+import Hero from "../../Components/Hero";
+import Categories from "../../Components/Categories";
+import Catalog from "../../Components/Catalog";
+import HowItWorks from "../../Components/HowItWorks";
+import BecomeExpert from "../../Components/BecomeExpert";
 import "./home.css";
 
 const Home = () => {
@@ -20,7 +20,7 @@ const Home = () => {
     setTopic(t);
     setFormat("all");
     scrollToCatalog();
-  };
+  }; 
 
   return (
     <main>

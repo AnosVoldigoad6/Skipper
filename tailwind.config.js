@@ -8,16 +8,16 @@ export default {
   theme: {
     extend: {},
     screens: {
-      '2xl': { 'max': '1535px' },
+      '2xl': { 'max': '2560' },
       // => @media (max-width: 1535px) { ... }
 
-      'xl': { 'max': '1279px' },
+      'xl': { 'max': '1920px' },
       // => @media (max-width: 1279px) { ... }
 
-      'lg': { 'max': '1023px' },
+      'lg': { 'max': '1440px' },
       // => @media (max-width: 1023px) { ... }
 
-      'md': { 'max': '767px' },
+      'md': { 'max': '840px' },
       // => @media (max-width: 767px) { ... }
 
       'sm': { 'max': '400px' },

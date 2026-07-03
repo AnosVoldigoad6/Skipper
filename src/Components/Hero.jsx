@@ -11,9 +11,9 @@ const Hero = ({ query, setQuery, onSubmit, onQuickPick }) => {
 
   return (
     <section className="w-full bg-[#F5F8FC] dark:bg-[#1b2226] pt-[60px] pb-[80px] overflow-hidden">
-      <div className="w-[90%] max-w-[1400px] m-auto grid grid-cols-1 lg:grid-cols-2 gap-[60px] items-center">
+      <div className="w-[90%] max-w-[1400px] m-auto flex flex-col lg:flex-row items-center justify-between gap-[60px]">
         {/* Левая колонка */}
-        <div>
+        <div className="w-full lg:flex-1">
           <div className="inline-flex items-center gap-[8px] bg-[#E8F0FE] dark:bg-[#2c353a] rounded-full px-[16px] py-[8px]">
             <span className="w-[6px] h-[6px] rounded-full bg-[#2563EB]" />
             <span className="text-[13px] font-medium text-[#2563EB]">
@@ -21,8 +21,11 @@ const Hero = ({ query, setQuery, onSubmit, onQuickPick }) => {
             </span>
           </div>
 
-          <h1 className="text-[44px] lg:text-[52px] leading-[1.15] font-extrabold text-[#0D233B] dark:text-white mt-[24px]">
-            Найдём <span className="text-[#2563EB]">специалиста</span> для любой задачи
+          <h1 className="text-[60px] lg:text-[52px] leading-[1.15] font-extrabold text-[#0D233B] dark:text-white mt-[24px]">
+            Найдём
+            <br />
+             <span className="text-[#2563EB]">специалиста</span> для <br />
+              любой задачи
           </h1>
 
           <p className="text-[16px] text-[#64748B] dark:text-gray-400 mt-[20px] max-w-[520px]">
@@ -82,7 +85,7 @@ const Hero = ({ query, setQuery, onSubmit, onQuickPick }) => {
         </div>
 
         {/* Правая колонка — лупа со специалистами */}
-        <div className="relative flex justify-center items-center">
+        <div className="w-full lg:flex-1 flex justify-center items-center">
           <div className="relative w-[340px] h-[340px] sm:w-[420px] sm:h-[420px] rounded-full border-[3px] border-[#0D233B] dark:border-white flex items-center justify-center">
             <div className="grid grid-cols-3 gap-[14px] p-[30px]">
               {heroAvatars.map((a, i) => (
@@ -131,6 +134,6 @@ const Hero = ({ query, setQuery, onSubmit, onQuickPick }) => {
       </div>
     </section>
   );
-};
+}; 
 
 export default Hero;

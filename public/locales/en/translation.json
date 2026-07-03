@@ -3,8 +3,14 @@
         "home":"Home",
         "about":"About",
         "contact":"Contact",
-        "registration": "Sing Up"
+        "registration": "Sing Up",
 
+        "categories": "Categories",
+        "specialists": "Specialists",
+        "how": "How it works",
+        "experts": "Become an expert",
+        "login": "Log in",
+        "findExpert": "Find an expert"
     },
 
 
